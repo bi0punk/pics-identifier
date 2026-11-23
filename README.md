@@ -178,7 +178,8 @@ Si YOLO no está instalado, `balanced` continúa con el análisis básico y mues
 - `resultados.csv`: revisión y filtrado en planilla.
 - `resultados.json`: salida completa para integraciones.
 - `galeria.html`: galería offline con filtros.
-- `fototriage.sqlite3`: historial de ejecuciones y explicaciones.
+
+El historial de ejecuciones y explicaciones (`fototriage.sqlite3`) lo gestiona `--db`, no `--report`.
 
 ## Configuración
 
